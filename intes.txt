@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mundo Anime</title>
+  <style>
+    body { font-family: Arial; background-color: #f5f5f5; margin: 0; }
+    header { background-color: #2c3e50; color: white; padding: 20px; text-align: center; }
+    nav { background-color: #34495e; padding: 10px; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; }
+    section { padding: 20px; }
+    h2 { color: #2c3e50; }
+    footer { background-color: #2c3e50; color: white; text-align: center; padding: 10px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mundo Anime</h1>
+    <p>Noticias, actualizaciones y próximos lanzamientos</p>
+  </header>
+
+  <nav>
+    <a href="#info">Información</a>
+    <a href="#actualizaciones">Actualizaciones</a>
+    <a href="#lanzamientos">Próximos lanzamientos</a>
+  </nav>
+
+  <section id="info">
+    <h2>Información de Animes</h2>
+    <p>Aquí puedes incluir reseñas, sinopsis y datos curiosos de tus animes favoritos.</p>
+  </section>
+
+  <section id="actualizaciones">
+    <h2>Actualizaciones</h2>
+    <p>Noticias recientes sobre episodios, temporadas nuevas y anuncios oficiales.</p>
+  </section>
+
+  <section id="lanzamientos">
+    <h2>Próximos lanzamientos</h2>
+    <ul>
+      <li>Anime X - Estreno en septiembre 2026</li>
+      <li>Anime Y - Nueva temporada en octubre 2026</li>
+      <li>Anime Z - Película en diciembre 2026</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Mundo Anime - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
